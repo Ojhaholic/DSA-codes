@@ -1,0 +1,20 @@
+class Solution {
+    int diam = 0;
+
+    public int diameterOfBinaryTree(TreeNode root){
+        longestPath(root);
+        return diam;
+
+    }
+
+    public int longestPath(TreeNode root) {
+        if (root == null) {
+            return 0;
+        }
+
+        int lp = longestPath(root.left);
+        int rp = longestPath(root.right);
+        diam = Math.max(diam, lp + rp);
+        return 1+Math.max(lp, rp);
+    }
+}
