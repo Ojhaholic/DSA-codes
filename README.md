@@ -4,7 +4,7 @@ My daily log of LeetCode problems and core Data Structures & Algorithms practice
 
 ## Author
 
-**Devansh Ojha** · B.Tech CSE
+**Devansh Ojha** · B.Tech CSE · [LeetCode](https://leetcode.com/u/ojhaholic/) · [LinkedIn](https://www.linkedin.com/in/ojhaholic/)
 
 ## Code Format
 
